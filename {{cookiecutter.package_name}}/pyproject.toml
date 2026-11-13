@@ -236,6 +236,10 @@ known-first-party = [
 # see https://docs.astral.sh/ruff/settings/#format_docstring-code-format
 docstring-code-format = true
 
+[tool.codespell]
+# Ref: https://github.com/codespell-project/codespell#using-a-config-file
+skip = '.git,.gitignore,.gitattributes,*.svg,docs/build'
+
 [tool.bumpversion]
 current_version = "0.0.1-dev"
 parse = "(?P<major>\\d+)\\.(?P<minor>\\d+)\\.(?P<patch>\\d+)(?:-(?P<release>[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*))?(?:\\+(?P<build>[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*))?"
