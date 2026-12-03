@@ -6,7 +6,7 @@ To help us out with reviewing, please consider the following:
 - Does this pull request include a descriptive title?
 - Does this pull request include references to any relevant issues?
 
-{%- if cookiecutter.capitulate_to_generative_ai|lower == "false"%}
+{% if cookiecutter.capitulate_to_generative_ai|lower == "false" %}
 Contributions produced with the assistance of generative artificial
 intelligence (AI) are not welcome.
 {%- endif %}
