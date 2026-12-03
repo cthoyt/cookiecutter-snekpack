@@ -11,6 +11,7 @@
   "pre_commit": [false, true],
   "gitlab": [false, true],
   "runner": ["just", "tox", "nox"],
+  "capitulate_to_generative_ai": [false, true],
   "citation_file": [false, true],
   "__not_charlie": "{% if cookiecutter['author_name'] == 'Charles Tapley Hoyt' %}{% else %}true{% endif %}",
   "__runner": "{% if cookiecutter['runner'] == 'tox' %}tox -e{% elif cookiecutter['runner'] == 'just' %}just{% else %}nox -s{% endif %}",

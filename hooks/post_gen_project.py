@@ -19,6 +19,9 @@ if __name__ == "__main__":
     if "{{ cookiecutter.gitlab|lower }}" == "false":
         PROJECT_DIRECTORY.joinpath(".gitlab-ci.yml").unlink()
 
+    if "{{ cookiecutter.capitulate_to_generative_ai|lower }}" == "true":
+        PROJECT_DIRECTORY.joinpath(".github", "AI_POLICY.md").unlink()
+
     match "{{ cookiecutter.runner }}":
         case "just":
             PROJECT_DIRECTORY.joinpath("tox.ini").unlink()
