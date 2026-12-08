@@ -87,6 +87,7 @@ Your new python package will have the following:
 - A pre-formatted CONTRIBUTING guide
 - A copy of the [Contributor Covenant 3.0](https://www.contributor-covenant.org)
   as a basic code of conduct
+- Automated releases on GitHub with each tag
 
 ## Attribution
 
