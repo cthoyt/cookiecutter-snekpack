@@ -13,4 +13,4 @@ In short:
 - Users violating this policy will have their contributions deleted and be
   banned from the project.
 
-This policy is subject to change at any time.
+This policy is subject to change at any time, without notice.
